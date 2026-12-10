@@ -67,6 +67,15 @@
       "dependencyDashboardApproval": true,
       "automerge": false,
       "minimumReleaseAge": "14 days"
+    },
+    {
+      "description": "Expedite and automerge security vulnerability updates immediately",
+      "isVulnerabilityAlert": true,
+      "groupName": null,
+      "schedule": ["at any time"],
+      "minimumReleaseAge": null,
+      "dependencyDashboardApproval": false,
+      "automerge": true
     }
   ]
 }
