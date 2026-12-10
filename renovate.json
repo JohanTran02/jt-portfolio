@@ -30,7 +30,7 @@
       "description": "Update semantic-release version used by bunx",
       "managerFilePatterns": ["^\\.github/workflows/[^/]+\\.ya?ml$"],
       "matchStrings": ["\\srun: bunx semantic-release@(?<currentValue>.*?)\\s"],
-      "datasourceTemplate": "bun",
+      "datasourceTemplate": "npm",
       "depNameTemplate": "semantic-release"
     }
   ],
