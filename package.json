@@ -23,7 +23,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "gsap": "^3.13.0",
-    "lucide-react": "^1.1.0",
+    "lucide-react": "^1.2.0",
     "next": "^16.0.7",
     "oxlint-tsgolint": "^7.0.2003",
     "radix-ui": "^1.4.2",
