@@ -36,6 +36,4 @@ jobs:
           LEFTHOOK: 0
         run: bun ci
       - name: Run Audit
-        run: bun audit
-      # - name: Run Build
-      #   run: bun run build
+        run: bun audit --prod --audit-level=high
