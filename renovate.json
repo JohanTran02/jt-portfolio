@@ -15,7 +15,8 @@
   },
   "vulnerabilityAlerts": {
     "enabled": true,
-    "automerge": true
+    "automerge": true,
+    "minimumReleaseAge": null
   },
   "osvVulnerabilityAlerts": true,
   "timezone": "Europe/Paris",
