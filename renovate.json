@@ -30,7 +30,7 @@
       "description": "Update semantic-release version used by bunx",
       "managerFilePatterns": ["^\\.github/workflows/[^/]+\\.ya?ml$"],
       "matchStrings": ["\\srun: bunx semantic-release@(?<currentValue>.*?)\\s"],
-      "datasourceTemplate": "bun",
+      "datasourceTemplate": "npm",
       "depNameTemplate": "semantic-release"
     }
   ],
@@ -67,6 +67,16 @@
       "dependencyDashboardApproval": true,
       "automerge": false,
       "minimumReleaseAge": "14 days"
+    },
+    {
+      "description": "Expedite and automerge security vulnerability updates immediately",
+      "matchPackageNames": ["*"],
+      "isVulnerabilityAlert": true,
+      "groupName": null,
+      "schedule": [],
+      "minimumReleaseAge": null,
+      "dependencyDashboardApproval": false,
+      "automerge": true
     }
   ]
 }
