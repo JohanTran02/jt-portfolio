@@ -28,6 +28,7 @@ export default defineConfig({
         unnamedComponents: "arrow-function",
       },
     ],
+    "sonarjs/no-empty-test-file": "off",
   },
   settings: jsPluginSettings,
 });
