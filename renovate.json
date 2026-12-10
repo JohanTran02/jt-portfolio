@@ -70,9 +70,10 @@
     },
     {
       "description": "Expedite and automerge security vulnerability updates immediately",
+      "matchPackageNames": ["*"],
       "isVulnerabilityAlert": true,
       "groupName": null,
-      "schedule": ["at any time"],
+      "schedule": [],
       "minimumReleaseAge": null,
       "dependencyDashboardApproval": false,
       "automerge": true
