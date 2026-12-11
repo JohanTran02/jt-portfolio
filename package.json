@@ -42,7 +42,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "commitizen": "5.1.0",
-    "cz-conventional-changelog": "3.3.0",
+    "cz-conventional-changelog": "4.0.0",
     "eslint-plugin-github": "6.1.2",
     "eslint-plugin-sonarjs": "4.2.3",
     "lefthook": "2.3.2",
