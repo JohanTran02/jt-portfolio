@@ -24,7 +24,7 @@
     "clsx": "^2.1.1",
     "gsap": "^3.13.0",
     "lucide-react": "^1.7.0",
-    "next": "^16.0.7",
+    "next": "^16.0.11",
     "oxlint-tsgolint": "^7.0.2009",
     "radix-ui": "^1.4.2",
     "react": "19.3.1",
