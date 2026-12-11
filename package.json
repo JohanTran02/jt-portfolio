@@ -26,7 +26,7 @@
     "lucide-react": "^1.7.0",
     "next": "^16.1.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "radix-ui": "^1.4.3",
+    "radix-ui": "^1.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "tailwind-merge": "^3.7.3",
