@@ -30,7 +30,7 @@
         "@types/node": "26.6.12",
         "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
-        "commitizen": "6.0.1",
+        "commitizen": "6.0.2",
         "cz-conventional-changelog": "5.0.1",
         "eslint-plugin-github": "6.1.2",
         "eslint-plugin-sonarjs": "4.2.3",
@@ -735,7 +735,7 @@
 
     "commander": ["commander@15.1.0", "", {}, "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ=="],
 
-    "commitizen": ["commitizen@6.0.1", "", { "dependencies": { "@commitizen/config": "1.0.1", "cachedir": "2.4.0", "dedent": "1.7.2", "detect-indent": "7.0.2", "inquirer": "8.2.7", "minimist": "1.2.8" }, "bin": { "cz": "bin/git-cz", "git-cz": "bin/git-cz", "commitizen": "bin/commitizen" } }, "sha512-OduXb4IVZ164sfg+CsXVRmB2/xBLB7cbubrKPUf/i850GIkBv6c/bcA+xlM8uylXXeGSxnWCperM+qsatsNCYA=="],
+    "commitizen": ["commitizen@6.0.2", "", { "dependencies": { "@commitizen/config": "1.0.1", "cachedir": "2.4.0", "dedent": "1.7.2", "detect-indent": "7.0.2", "inquirer": "8.2.7", "minimist": "1.2.8" }, "bin": { "cz": "bin/git-cz", "git-cz": "bin/git-cz", "commitizen": "bin/commitizen" } }, "sha512-Xw4ypqBXsNutHbjok34YoNA3hYMBC14O6G0XSpa5xOJ7j4ur220mPPug3qv7y/Rqma8V1Ixa0aEFQFvzk/5IDQ=="],
 
     "concat-map": ["concat-map@0.0.1", "", {}, "sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg=="],
 
