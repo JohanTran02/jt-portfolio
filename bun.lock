@@ -31,7 +31,7 @@
         "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "commitizen": "6.1.0",
-        "cz-conventional-changelog": "6.1.0",
+        "cz-conventional-changelog": "6.1.1",
         "eslint-plugin-github": "6.1.2",
         "eslint-plugin-sonarjs": "4.2.3",
         "lefthook": "2.3.2",
@@ -785,7 +785,7 @@
 
     "csstype": ["csstype@3.2.3", "", {}, "sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ=="],
 
-    "cz-conventional-changelog": ["cz-conventional-changelog@6.1.0", "", { "dependencies": { "@commitizen/config": "^1.0.1", "@inquirer/prompts": "^8.8.1", "conventional-commit-types": "^3.0.0", "word-wrap": "^1.2.5" }, "optionalDependencies": { "@commitlint/load": "^21.3.0" } }, "sha512-mJXFKJux6UDh6frb1nhBUq2cG7VI9O1IAW3xnbkpCsvTXxKzPbo3ZdxuYqrByPq/Tn7c7eC2yYUkDtbfytE1hw=="],
+    "cz-conventional-changelog": ["cz-conventional-changelog@6.1.1", "", { "dependencies": { "@commitizen/config": "^1.0.1", "@inquirer/prompts": "^8.8.1", "conventional-commit-types": "^3.0.0", "word-wrap": "^1.2.5" }, "optionalDependencies": { "@commitlint/load": "^21.3.0" } }, "sha512-nbmf8ZZDA2xBFOl+ieBT2GQpUeSUlveumbJtGDZShXFhYz8khHDCmxxRDiOZ6aBijjkUcXoZ9Wuq0VB388I6IA=="],
 
     "damerau-levenshtein": ["damerau-levenshtein@1.0.8", "", {}, "sha512-sdQSFB7+llfUcQHUQO3+B8ERRj0Oa4w9POWMI/puGtuf7gFywGmkaLCElnudfTiKZV+NvHqL0ifzdrI8Ro7ESA=="],
 
