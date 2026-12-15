@@ -7,6 +7,7 @@
     ":semanticCommits",
     ":automergePr"
   ],
+  "baseBranchPatterns": ["alpha", "main"],
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
@@ -29,53 +30,63 @@
       "customType": "regex",
       "description": "Update semantic-release version used by bunx",
       "managerFilePatterns": ["^\\.github/workflows/[^/]+\\.ya?ml$"],
-      "matchStrings": ["\\srun: bunx semantic-release@(?<currentValue>.*?)\\s"],
+      "matchStrings": [
+        "\\srun: bunx semantic-release@(?<currentValue>[^\\s]+)(?:\\s|$)"
+      ],
       "datasourceTemplate": "npm",
       "depNameTemplate": "semantic-release"
     }
   ],
   "packageRules": [
     {
-      "description": "Schedule non-major updates during typical non-office hours on weekdays (10 PM - 5 AM)",
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
-      "schedule": "* 0-4,22-23 * * 1-5",
-      "groupName": "dependencies(non-major)",
-      "automerge": true,
-      "minimumReleaseAge": "14 days"
-    },
-    {
-      "description": "Schedule non-major dev updates during typical non-office hours on weekdays (10 PM - 5 AM)",
-      "matchDepTypes": ["devDependencies"],
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
-      "schedule": "* 0-4,22-23 * * 1-5",
-      "groupName": "devdependencies(non-major)",
-      "automerge": true,
-      "minimumReleaseAge": "14 days"
-    },
-    {
-      "description": "Schedule linter and formatter updates on Monday mornings (before 4 AM)",
-      "matchDepTypes": ["devDependencies"],
-      "schedule": "* 0-3 * * 1",
-      "matchPackageNames": ["oxlint", "oxfmt", "ultracite"],
-      "groupName": "linters/formatters devdependencies(non-major)",
-      "automerge": true,
-      "minimumReleaseAge": "14 days"
-    },
-    {
-      "description": "Block major updates and require manual dashboard approval",
-      "matchUpdateTypes": ["major"],
-      "dependencyDashboardApproval": true,
-      "automerge": false,
-      "minimumReleaseAge": "14 days"
-    },
-    {
-      "description": "Expedite and automerge security vulnerability updates immediately",
+      "description": "Security vulnerability updates only on main",
       "matchPackageNames": ["*"],
       "isVulnerabilityAlert": true,
+      "matchBaseBranches": ["main"],
       "groupName": null,
       "schedule": [],
       "minimumReleaseAge": null,
       "dependencyDashboardApproval": false,
+      "automerge": true
+    },
+    {
+      "description": "Disable major updates on main (promote from alpha instead)",
+      "matchBaseBranches": ["main"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "Block major updates on alpha until manually approved on dashboard",
+      "matchBaseBranches": ["alpha"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    },
+    {
+      "description": "Linter and formatter updates on alpha (Monday mornings)",
+      "matchBaseBranches": ["alpha"],
+      "matchDepTypes": ["devDependencies"],
+      "schedule": ["* 0-3 * * 1"],
+      "matchPackageNames": ["oxlint", "oxfmt", "ultracite"],
+      "groupName": "linters/formatters devdependencies(non-major)",
+      "automerge": true
+    },
+    {
+      "description": "devDependencies updates on alpha (weekday nights)",
+      "matchBaseBranches": ["alpha"],
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
+      "schedule": ["* 0-4,22-23 * * 1-5"],
+      "groupName": "devdependencies(non-major)",
+      "automerge": true
+    },
+    {
+      "description": "Routine production dependency updates on alpha (weekday nights)",
+      "matchBaseBranches": ["alpha"],
+      "matchDepTypes": ["dependencies"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
+      "schedule": ["* 0-4,22-23 * * 1-5"],
+      "groupName": "dependencies(non-major)",
       "automerge": true
     }
   ]
