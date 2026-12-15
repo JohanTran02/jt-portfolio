@@ -50,9 +50,9 @@
       "automerge": true
     },
     {
-      "description": "Disable major updates on main (promote from alpha instead)",
+      "description": "Disable all non-security updates on main (promote from alpha instead)",
       "matchBaseBranches": ["main"],
-      "matchUpdateTypes": ["major"],
+      "isVulnerabilityAlert": false,
       "enabled": false
     },
     {
