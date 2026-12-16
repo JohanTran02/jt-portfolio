@@ -7,7 +7,7 @@
     ":semanticCommits",
     ":automergePr"
   ],
-  "baseBranchPatterns": ["alpha", "main"],
+  "baseBranchPatterns": ["alpha"],
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
@@ -39,10 +39,9 @@
   ],
   "packageRules": [
     {
-      "description": "Security vulnerability updates only on main",
+      "description": "Expedite and automerge security fixes immediately on alpha",
       "matchPackageNames": ["*"],
       "isVulnerabilityAlert": true,
-      "matchBaseBranches": ["main"],
       "groupName": null,
       "schedule": [],
       "minimumReleaseAge": null,
@@ -50,43 +49,16 @@
       "automerge": true
     },
     {
-      "description": "Disable all non-security updates on main (promote from alpha instead)",
-      "matchBaseBranches": ["main"],
-      "isVulnerabilityAlert": false,
-      "enabled": false
-    },
-    {
-      "description": "Block major updates on alpha until manually approved on dashboard",
-      "matchBaseBranches": ["alpha"],
+      "description": "Queue major updates for manual dashboard approval",
       "matchUpdateTypes": ["major"],
       "dependencyDashboardApproval": true,
       "automerge": false
     },
     {
-      "description": "Linter and formatter updates on alpha (Monday mornings)",
-      "matchBaseBranches": ["alpha"],
-      "matchDepTypes": ["devDependencies"],
+      "description": "Bundle all non-major updates into one weekly off-hours PR",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
       "schedule": ["* 0-3 * * 1"],
-      "matchPackageNames": ["oxlint", "oxfmt", "ultracite"],
-      "groupName": "linters/formatters devdependencies(non-major)",
-      "automerge": true
-    },
-    {
-      "description": "devDependencies updates on alpha (weekday nights)",
-      "matchBaseBranches": ["alpha"],
-      "matchDepTypes": ["devDependencies"],
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
-      "schedule": ["* 0-4,22-23 * * 1-5"],
-      "groupName": "devdependencies(non-major)",
-      "automerge": true
-    },
-    {
-      "description": "Routine production dependency updates on alpha (weekday nights)",
-      "matchBaseBranches": ["alpha"],
-      "matchDepTypes": ["dependencies"],
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
-      "schedule": ["* 0-4,22-23 * * 1-5"],
-      "groupName": "dependencies(non-major)",
+      "groupName": "all-non-major",
       "automerge": true
     }
   ]
