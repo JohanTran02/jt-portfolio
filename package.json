@@ -23,10 +23,10 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "gsap": "^3.15.1",
-    "lucide-react": "^1.7.0",
+    "lucide-react": "^1.8.0",
     "next": "^16.4.0",
-    "oxlint-tsgolint": "^7.0.2009",
-    "radix-ui": "^1.8.4",
+    "oxlint-tsgolint": "^7.1.2000",
+    "radix-ui": "^1.9.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "tailwind-merge": "^3.7.3",
@@ -50,7 +50,7 @@
     "oxlint": "1.98.0",
     "oxlint-plugin-react-doctor": "0.9.23",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "ultracite": "8.3.2"
   },
   "config": {
